@@ -19,7 +19,7 @@
 
 ### 👨‍💻 About Me
 
-> 🚀 **Full-Stack Software Engineer & Backend Builder** dedicated to architecting scalable backend systems, high-throughput APIs, and responsive, interactive web applications.
+> 🚀 **Full-Stack Developer** dedicated to architecting scalable backend systems, high-throughput APIs, and responsive, interactive web applications.
 
 - 💻 **Core Tech Stack:** TypeScript, React, Node.js, Express, PostgreSQL, Redis & Python
 - ⚡ **Engineering Highlights:** Built ACID-compliant payroll processing engines, conflict-free resource scheduling with PostgreSQL GiST constraints, and low-latency RESTful microservices
